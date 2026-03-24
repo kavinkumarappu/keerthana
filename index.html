@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Keerthana! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Sparkles Container -->
+    <div id="sparkle-container"></div>
+
+    <!-- Opening Screen -->
+    <div id="opening-screen" class="screen active">
+        <div class="opening-content">
+            <h1 class="glow-text animate-pop">🎉 Happy Birthday 🎉</h1>
+            <button id="open-surprise-btn" class="glow-btn">Open Your Surprise</button>
+        </div>
+    </div>
+
+    <!-- Main Surprise Container -->
+    <div id="main-container" class="screen">
+        <!-- Floating Balloons Container -->
+        <div id="balloon-container"></div>
+
+        <!-- Gift Box Section -->
+        <div id="gift-section" class="active">
+            <div class="gift-box" id="gift-box">
+                <div class="gift-lid"></div>
+                <div class="gift-box-body"></div>
+                <div class="gift-ribbon-v"></div>
+                <div class="gift-ribbon-h"></div>
+                <div class="gift-bow"></div>
+            </div>
+            <p id="gift-instruction">Click the gift to open!</p>
+        </div>
+
+        <!-- Birthday Cake Section (Hidden initially) -->
+        <div id="cake-section" class="hidden">
+            <div class="cake-container">
+                <div class="cake">
+                    <div class="layer layer-bottom"></div>
+                    <div class="layer layer-middle"></div>
+                    <div class="layer layer-top"></div>
+                    <div class="candles">
+                        <div class="candle"><div class="flame"></div></div>
+                        <div class="candle"><div class="flame"></div></div>
+                        <div class="candle"><div class="flame"></div></div>
+                    </div>
+                </div>
+            </div>
+            <button id="cut-cake-btn" class="glow-btn">Cut the Cake 🎂</button>
+        </div>
+
+        <!-- Birthday Message Card (Hidden initially) -->
+        <div id="message-card" class="message-card hidden">
+            <div class="card-content">
+                <p id="birthday-text"></p>
+                <div class="photo-gallery">
+                    <div class="polaroid" style="--rotation: -5deg">
+                        <img src="photo_1.jpg" alt="Memory 1" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 10px;">
+                        <p>Memories</p>
+                    </div>
+                    <div class="polaroid" style="--rotation: 0deg">
+                        <img src="photo_2.jpg" alt="Memory 2" style="width: 100px; height: 100px; object-fit: cover; margin-bottom: 10px;">
+                        <p>Fun Times</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Message (Hidden initially) -->
+        <div id="final-screen" class="final-screen hidden">
+            <h2 class="glow-text large">Once Again…</h2>
+            <h1 class="glow-text extra-large">🎉 HAPPY BIRTHDAY KEERTHANA 🎉</h1>
+            <div id="falling-hearts"></div>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="birthday-music" loop>
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
